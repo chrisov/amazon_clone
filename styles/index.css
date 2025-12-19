@@ -12,16 +12,19 @@ body {
   	/* gap: 20px; */
 }
 
-.logo-img {
+.logo-container {
 	display: inline-block;
-	height: 30px;
-	padding-left: 25px;
-	padding-top: 5px;
+	padding: 5px 25px;
 	margin-right: 450px;
+	transition: box-shadow 0.2s;
+}
+
+.logo-img {
+	display: block;
+	height: 30px;
 }
 
 .logo-img:hover {
-	display: inline-block;
 	box-shadow: 0 0 0 1px white;
 }
 
@@ -106,6 +109,5 @@ body {
 }
 
 .cart:hover {
-	display: inline-block;
 	box-shadow: 0 0 0 1px white;	
 }
